@@ -1,0 +1,12 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+.vscode/*
+
+experiments/*
+run_experiments.sh
+
+scripts/*
+fig/*
